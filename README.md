@@ -16,9 +16,9 @@ It uses a Bidirectional LSTM (Long Short-Term Memory) neural network trained on 
 
 ⚙️ Installation & Setup
 1. Clone the Repository
-git clone https://github.com/Sahil2802/comment-toxicity.git
+git clone https://github.com/suryanshi04/Toxic-comment-finder.git
 cd comment-toxicity
-2. Create Virtual Environment
+3. Create Virtual Environment
 It's recommended to use a virtual environment to manage dependencies.
 
 # Windows
